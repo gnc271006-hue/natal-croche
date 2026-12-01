@@ -25,10 +25,22 @@ export interface GalleryImageItem {
 
 export const GALLERY_IMAGES: GalleryImageItem[] = [
   {
+    id: 'foto-arvore',
+    title: 'Árvore de Natal em Crochê',
+    src: '/gallery/Gemini_Generated_Image_cugxv0cugxv0cugx (3).jpeg',
+    subtitle: 'Aplique pronto com estrelinhas e detalhes bordados',
+  },
+  {
     id: 'arvore',
     title: 'Árvore de Natal em Camadas',
     src: '/gallery/Code_Generated_Image (5).jpeg',
     subtitle: 'Ficha ilustrada com materiais e passo a passo',
+  },
+  {
+    id: 'foto-meia',
+    title: 'Meia de Natal em Crochê',
+    src: '/gallery/Gemini_Generated_Image_cugxv0cugxv0cugx (2).jpeg',
+    subtitle: 'Peça artesanal finalizada com punho creme',
   },
   {
     id: 'meia',
@@ -37,10 +49,10 @@ export const GALLERY_IMAGES: GalleryImageItem[] = [
     subtitle: 'Instruções detalhadas e dica de acabamento',
   },
   {
-    id: 'estrela',
-    title: 'Estrela de Cinco Pontas',
-    src: '/gallery/Code_Generated_Image (2).jpeg',
-    subtitle: 'Abreviações e orientação de blocagem',
+    id: 'foto-bolinha',
+    title: 'Bolinha de Natal em Crochê',
+    src: '/gallery/Gemini_Generated_Image_cugxv0cugxv0cugx (5).jpeg',
+    subtitle: 'Enfeite natalino pronto para presentear',
   },
   {
     id: 'enfeite',
@@ -49,16 +61,22 @@ export const GALLERY_IMAGES: GalleryImageItem[] = [
     subtitle: 'Guia completo com montagem da tampa e alça',
   },
   {
+    id: 'foto-bengala',
+    title: 'Bengala Doce em Crochê',
+    src: '/gallery/Gemini_Generated_Image_cugxv0cugxv0cugx (4).jpeg',
+    subtitle: 'Lembrancinha artesanal com etiqueta kraft',
+  },
+  {
     id: 'bengala',
     title: 'Bengala Doce Listrada',
     src: '/gallery/Code_Generated_Image (1).jpeg',
     subtitle: 'Troca de cores e curvas em carreiras planas',
   },
   {
-    id: 'floco',
-    title: 'Floco de Neve de Seis Pontas',
-    src: '/gallery/Code_Generated_Image (11).jpeg',
-    subtitle: 'Receita delicada com picôs e blocagem',
+    id: 'foto-gorro',
+    title: 'Gorro de Papai Noel em Crochê',
+    src: '/gallery/Gemini_Generated_Image_cugxv0cugxv0cugx (1).jpeg',
+    subtitle: 'Aplique natalino pronto com pompom',
   },
   {
     id: 'gorro',
@@ -67,10 +85,10 @@ export const GALLERY_IMAGES: GalleryImageItem[] = [
     subtitle: 'Passo a passo com aba creme e pompom',
   },
   {
-    id: 'presente',
-    title: 'Presente Embrulhado',
-    src: '/gallery/Code_Generated_Image (8).jpeg',
-    subtitle: 'Pacote com tiras de fita e laço aplicado',
+    id: 'foto-gengibre',
+    title: 'Boneco de Gengibre em Crochê',
+    src: '/gallery/Gemini_Generated_Image_cugxv0cugxv0cugx.jpeg',
+    subtitle: 'Peça finalizada com detalhes em ponto bordado',
   },
   {
     id: 'gengibre',
@@ -89,12 +107,6 @@ export const GALLERY_IMAGES: GalleryImageItem[] = [
     title: 'Luva de Inverno',
     src: '/gallery/Code_Generated_Image (6).jpeg',
     subtitle: 'Modelagem do polegar e punho texturizado',
-  },
-  {
-    id: 'vela',
-    title: 'Vela de Natal Acesa',
-    src: '/gallery/Code_Generated_Image.jpeg',
-    subtitle: 'Corpo estruturado com chama e pavio',
   },
 ];
 

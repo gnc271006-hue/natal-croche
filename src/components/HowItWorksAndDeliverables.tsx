@@ -1,6 +1,7 @@
 import type { CSSProperties } from 'react';
 import {
   Check,
+  Clock,
   Download,
   FileText,
   Gift,
@@ -333,6 +334,32 @@ export function HowItWorksAndDeliverables() {
                 </div>
               );
             })}
+          </div>
+          {/* Cartão de destaque: Praticidade e tempo de confecção */}
+          <div className="mx-auto mt-7 max-w-[780px] rounded-2xl border border-[#C49A45]/60 bg-[#FAF7F2] p-5 shadow-sm ring-1 ring-[#163024]/10 sm:mt-8 sm:p-6">
+            <div className="flex flex-col items-center gap-4 text-center sm:flex-row sm:items-center sm:gap-5 sm:text-left">
+              <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-[#C49A45]/50 bg-[#163024] text-[#E6C77E] shadow-xs">
+                <Clock className="h-5 w-5" aria-hidden="true" />
+              </div>
+
+              <div className="min-w-0 flex-1">
+                <p className="text-[11px] font-bold tracking-widest text-[#8A6A28] uppercase sm:text-xs">
+                  PRATICIDADE PARA SEU NATAL
+                </p>
+                <h3 className="mt-1 font-serif text-xl font-semibold leading-snug text-[#163024] sm:text-2xl">
+                  <span className="font-bold text-[#163024] underline decoration-[#C49A45] decoration-2 underline-offset-4 sm:text-[1.65rem]">
+                    Até 30 minutos
+                  </span>{' '}
+                  <span className="font-medium text-[#274636]">
+                    para criar cada peça!
+                  </span>
+                </h3>
+                <p className="mt-1.5 text-sm leading-relaxed text-[#4E463D]">
+                  Mesmo sem experiência com crochê, você pode acompanhar os modelos
+                  e criar lembrancinhas feitas à mão para pessoas especiais.
+                </p>
+              </div>
+            </div>
           </div>
         </div>
       </section>
